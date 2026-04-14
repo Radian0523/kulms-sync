@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "COSMOS_CONNECTION_STRING": "",
+    "COSMOS_DATABASE_ID": "kulms-sync",
+    "COSMOS_CONTAINER_ID": "sync-data",
+    "JWT_SECRET": "change-this-to-a-secure-random-string"
+  }
+}
